@@ -56,7 +56,7 @@ router.get("/:id", (req, res) => {
            state, weight, distance_travelled, log_time
     FROM truck_logs
     WHERE truck_id = ?
-    ORDER BY log_time limit 1;
+    ORDER BY log_time DESC limit 1;
   `;
 
   const trackerSql = `
